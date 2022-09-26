@@ -50,3 +50,6 @@
       * I can click a delete button, and it will delete the business entirely.
 
 # Review
+  * As a logged in user, I want to be able to view reviews and stars of a business.
+     * When I am on a business page:
+         * I can view reviews and stars that are associated with a business.
