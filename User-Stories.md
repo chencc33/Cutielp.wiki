@@ -33,8 +33,20 @@
     * While on a business page:
        * I can view details of the selected business. 
 ### Business Creation
+ * As a logged in user, I want to be able to create a new business.  
+    * While on the /business/new page:
+       * I can see a button that will display a business creation modal. 
+    * When I enter invalid data on the new business page:
+       * I would like the website to inform me of the validations I failed to pass.
 ### Business Update
+  * As a logged in user, I want to be able to update an existing business that I own.
+    * While I am on the /businesses/:id page:
+       * I would like to edit the existing business name, my email address, my phone number, my website, business food categories, address, etc.
+    * When I enter invalid data on the existing business page:
+       * I would like the website to inform me of the validations I failed to pass.
 ### Business Deletion
-
+  * As a logged in user, I want to be able to delete an existing business that I own, along with all reviews inside that business. 
+    * When I’m on a project page or on my profile page:
+      * I can click a delete button, and it will delete the business entirely.
 
 # Review
