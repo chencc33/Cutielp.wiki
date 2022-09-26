@@ -55,6 +55,10 @@
      * When I am on a business page:
          * I can view reviews and stars that are associated with a business and all reviews that I wrote.
 ### Review Creation
-  * As a logged in user, I want to be able to create a new review for a business.
+  * As a logged in user, I want to be able to create a new review and give stars for a business.
     * When I’m on a business page:
       * I want to see a button that will display a review creation modal.
+### Review Update
+  *  As a logged in user, I want to be able to change the review of a business I wrote.
+### Review Deletion
+  * As a logged in user, I want to be able to delete any one of my reviews that I wrote by clicking the delete button when the task is no longer needed. 
