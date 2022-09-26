@@ -83,6 +83,50 @@ Return all business of current user
             }
       ```
 ## Get details of a business from an id
+Return the details of a business by id
+* Require Authentication: false
+* Request
+  * Method: GET
+  * URL: api/businesses/:businessId
+  * Body: none
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    ```json
+      {
+            "1": {
+                "id": 1,
+                "ownerId": 1,
+                "name": "Panda House",
+                "email": "pandahouse@gmail.com",
+                "website":"www.pandahouse.com",
+                "open":"12pm",
+                "close":"9pm",
+                "phone":"5207864673",
+                "address":"892 Broadway Ave",
+                "city": "Mesa",
+                "state": "AZ",
+                "country": "United States",
+                "zipcode": 850719,
+                "description": "This is a great place for panda lovers and food lovers!",
+                "priceRange": 3
+            }
+      ```
+* Error response: Couldn't find a Business with the specified id
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Business couldn't be found",
+      "statusCode": 404
+    }
+    ```
+
 ## Create a business
 ## Update a business
 ## Delete a business
