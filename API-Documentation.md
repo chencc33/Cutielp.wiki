@@ -80,8 +80,8 @@ Return all business of current user
                 "zipcode": 850719,
                 "description": "This is a great place for panda lovers and food lovers!",
                 "priceRange": 3
-            }
-```
+        }
+    ```
 ## Get details of a business from an id
 ## Create a business
 ## Update a business
