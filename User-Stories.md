@@ -50,6 +50,11 @@
       * I can click a delete button, and it will delete the business entirely.
 
 # Review
+### Review View
   * As a logged in user, I want to be able to view reviews and stars of a business.
      * When I am on a business page:
-         * I can view reviews and stars that are associated with a business.
+         * I can view reviews and stars that are associated with a business and all reviews that I wrote.
+### Review Creation
+  * As a logged in user, I want to be able to create a new review for a business.
+    * When I’m on a business page:
+      * I want to see a button that will display a review creation modal.
