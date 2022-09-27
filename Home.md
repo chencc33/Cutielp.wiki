@@ -1,1 +1,1 @@
-Welcome to the Cutielp wiki!
+Cutielp is a Yelp clone.
