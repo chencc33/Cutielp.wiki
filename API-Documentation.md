@@ -83,7 +83,9 @@ Return all business of current user
                 "country": "United States",
                 "zipcode": 850719,
                 "description": "This is a great place for panda lovers and food lovers!",
-                "priceRange": 3
+                "priceRange": 3,
+                "createdAt": "date"
+                "updatedAt": "date"
             }
       ```
 ## Get details of a business from an id
