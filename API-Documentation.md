@@ -315,9 +315,241 @@ Delete an existing business.
       "statusCode": 404
     }
     ```
+
 # Review
-## Get all reviews of a business
-## Get all reviews of the current user
-## Create a review
+## Get all reviews of current user
+
+Returns all the reviews
+* Request
+  * Method: GET
+  * URL: api/reviews
+  * Body: none
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+      {
+            "1": {
+              "id": 1,
+              "userId": 1,
+              "businessId": 1,
+              "review": "It is a nice place!",
+              "stars": 5,
+              "Users":{
+                        "id": 1,
+                        "firstName": "Chen",
+                        "lastName": "Chen"
+              },
+              "Images":{
+                "1":{
+                      "id": 1,
+                      "reviewId": 1,
+                      "url": "image url"
+                }
+              }
+            },
+      ```
+
+
+## Get all reviews by a Business's id
+
+Returns all the reviews that belong to a business specified by id.
+
+* Request
+  * Method: GET
+  * URL: /api/businesses/:businessId/reviews
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    ```json
+      {
+            "1": {
+              "id": 1,
+              "userId": 1,
+              "businessId": 1,
+              "review": "It is a nice place!",
+              "stars": 5,
+              "Users":{
+                        "id": 1,
+                        "firstName": "Chen",
+                        "lastName": "Chen"
+              },
+              "Images":{
+                "1":{
+                      "id": 1,
+                      "reviewId": 1,
+                      "url": "image url"
+                }
+              }
+            },
+      ```
+
+* Error response: Couldn't find a review with the specified id
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Review couldn't be found",
+      "statusCode": 404
+    }
+    ```
+
+## Create a review for a business
+
+Create and return a review for a business
+
+* Request
+  * Method: POST
+  * URL: /api/businesses/:businessId/reviews
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    ```json
+    {
+      "review":  "It is a great place",
+      "stars": 4
+    }
+    ```
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+      ```json
+        {
+          "id": 1,
+          "userId": 1,
+          "businessId": 1,
+          "review": "It is a great place",
+          "stars": 4,
+        }
+        ```
+
+* Error response: Body Validation errors
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    ```json
+      {
+        "message": "Validation error",
+        "statusCode": 400,
+        "errors": {
+          "review": "Review is required",
+          "stars": "Stars must be an integer from 1 to 5",
+        }
+      }
+    ```
+
+* Error response: Couldn't find a business with the specified id
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Business couldn't be found",
+      "statusCode": 404
+    }
+    ```
 ## Update a review
-## Delete a review
+Update and return an existing reivew
+* Request
+  * Method: PUT
+  * URL: /api/reviews/:taskId
+  * Body:
+    ``` json
+      {
+        "review": "I like here",
+        "stars": 5
+      }
+    ```
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    ```json
+      {
+        "id": 1,
+        "userId": 1,
+        "businessId": 1,
+        "review": "I like here",
+        "stars": 5,
+        "createdAt": "2021-11-19 20:39:36",
+        "updatedAt": "2021-11-20 10:06:40"
+      }
+
+    ```
+* Error response: Couldn't find a review with the specified id
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Review couldn't be found",
+      "statusCode": 404
+    }
+    ```
+* Error response: Body validation errors
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    ```json
+      {
+        "message": "Validation error",
+        "statusCode": 400,
+        "errors": {
+          "review": "Review is required",
+          "stars": "Stars must be an integer from 1 to 5"
+        }
+      }
+    ```
+
+### Delete a Task
+
+Delete an existing task.
+
+* Request
+  * Method: DELETE
+  * URL: /api/reviews/:reviewId
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    ```json
+    {
+      "message": "Successfully deleted",
+      "statusCode": 200
+    }
+    ```
+* Error response: Couldn't find a review with the specified id
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Reivew couldn't be found",
+      "statusCode": 404
+    }
+    ```
