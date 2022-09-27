@@ -128,6 +128,78 @@ Return the details of a business by id
     ```
 
 ## Create a business
+* Require Authentication: true
+* Request
+  * Method: POST
+  * URL: api/projects
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+  ```json
+    {
+      "name": "App Academy Cafe",
+      "email": "aacafe@gmail.com",
+      "website":"www.aacafe.com",
+      "open":"3pm",
+      "close":"2am",
+      "phone":"6204859789",
+      "address": "893 AA Rd",
+      "city": "San Francisco",
+      "state": "California",
+      "country": "United State",
+      "zipcode": 356987,
+      "description": "Have some rest here, developers!",
+      "priceRange": 1,
+    }
+  ```
+* Successful Response
+  * Status Code: 201
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+  ```json
+    {
+      "id":3,
+      "ownerId":1,
+      "name": "App Academy Cafe",
+      "email": "aacafe@gmail.com",
+      "website":"www.aacafe.com",
+      "open":"3pm",
+      "close":"2am",
+      "phone":"6204859789",
+      "address": "893 AA Rd",
+      "city": "San Francisco",
+      "state": "California",
+      "country": "United State",
+      "zipcode": 356987,
+      "description": "Have some rest here, developers!",
+      "priceRange": 1,
+    }
+  ```
+* Error response: Body validation error
+
+  * Status Code: 400
+
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    ```json
+    {
+      "message": "Validation Error",
+      "statusCode": 400,
+      "errors": {
+        "name": "Name is required",
+        "open": "Open time is required",
+        "close": "Close time is required",
+        "address": "Address is required",
+        "city": "City is required",
+        "state": "State is required",
+        "zipcode": "Zipcode is required",
+        "description": "Description must be less than 2000 characters"
+      }
+    }
+    ```
 ## Update a business
 ## Delete a business
 # Review
