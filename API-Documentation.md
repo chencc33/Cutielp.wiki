@@ -29,7 +29,7 @@ Return all business
                 "zipcode": 850719,
                 "description": "This is a great place for panda lovers and food lovers!",
                 "priceRange": 3,
-                "createdAt": "date"
+                "createdAt": "date",
                 "updatedAt": "date"
             },
             "2": {
@@ -48,7 +48,7 @@ Return all business
                 "zipcode": 815097,
                 "description": "This is a great place for micky lovers and food lovers!",
                 "priceRange": 2,
-                "createdAt": "date"
+                "createdAt": "date",
                 "updatedAt": "date"
             }
         }
@@ -84,7 +84,7 @@ Return all business of current user
                 "zipcode": 850719,
                 "description": "This is a great place for panda lovers and food lovers!",
                 "priceRange": 3,
-                "createdAt": "date"
+                "createdAt": "date",
                 "updatedAt": "date"
             }
       ```
@@ -117,7 +117,33 @@ Return the details of a business by id
                 "country": "United States",
                 "zipcode": 850719,
                 "description": "This is a great place for panda lovers and food lovers!",
-                "priceRange": 3
+                "priceRange": 3,
+                "createdAt": "date",
+                "updatedAt": "date",
+                "numReviews": 1,
+                "avgStarRating": 5,
+                "Images":[
+                   {
+                     "id":1,
+                     "url":"imageurl",
+                     "bussinessId":1,
+                     "userId":1
+                   }
+                 ],
+                "Owner": {
+                    "id": 1,
+                    "firstName": "firstName",
+                    "lastName": "lastName"
+                  },
+                "Reviews": [
+                    {
+                      "id": 1
+                      "star": 5
+                      "review": "review info"
+                      "userId": 1
+                      "businessId": 1
+                    }
+                  ]
             }
       ```
 * Error response: Couldn't find a Business with the specified id
@@ -181,6 +207,8 @@ Return the details of a business by id
       "zipcode": 356987,
       "description": "Have some rest here, developers!",
       "priceRange": 1,
+      "createdAt": "date",
+      "updatedAt": "date"
     }
   ```
 * Error response: Body validation error
@@ -242,7 +270,9 @@ Updates and returns an existing project
                 "country": "United States",
                 "zipcode": 850719,
                 "description": "This is a great place for panda lovers and food lovers!",
-                "priceRange": 3
+                "priceRange": 3,
+                "createdAt": "date",
+                "updatedAt": "date"
             }
     }
     ```
@@ -323,7 +353,7 @@ Delete an existing business.
     ```
 
 # Review
-## Get all reviews of current user
+## Get all reviews of the current user
 
 Returns all the reviews
 * Request
@@ -344,18 +374,20 @@ Returns all the reviews
               "businessId": 1,
               "review": "It is a nice place!",
               "stars": 5,
+              "createdAt": "date",
+              "updatedAt": "date",
               "Users":{
-                        "id": 1,
-                        "firstName": "Chen",
-                        "lastName": "Chen"
+                 "id": 1,
+                   "firstName": "Chen",
+                   "lastName": "Chen"
               },
-              "Images":{
-                "1":{
+              "Images":[
+                 "1":{
                       "id": 1,
                       "reviewId": 1,
                       "url": "image url"
                 }
-              }
+              ]
             },
       ```
 
@@ -382,18 +414,20 @@ Returns all the reviews that belong to a business specified by id.
               "businessId": 1,
               "review": "It is a nice place!",
               "stars": 5,
+              "createdAt": "date",
+              "updatedAt": "date",
               "Users":{
                         "id": 1,
                         "firstName": "Chen",
                         "lastName": "Chen"
               },
-              "Images":{
+              "Images":[
                 "1":{
                       "id": 1,
                       "reviewId": 1,
                       "url": "image url"
                 }
-              }
+              ]
             },
       ```
 
@@ -439,6 +473,8 @@ Create and return a review for a business
           "businessId": 1,
           "review": "It is a great place",
           "stars": 4,
+          "createdAt": "date",
+          "updatedAt": "date",
         }
         ```
 
