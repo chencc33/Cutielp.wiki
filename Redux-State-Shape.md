@@ -7,24 +7,24 @@
       "id":1,
       "firstName":"Chen",
       "lastName":"Chen",
-      ...other user Info
+      "...other user Info"
     }
   },
   "businesses":{
     "1":{
       "id":1,
       "name": "panda house",
-      ...other business data
+      "...other business data"
     },
-    Owner: {
+    "Owner": {
       "id":1,
       "firstName":"Chen",
-      ...other user Info
+      "...other user Info"
     },
-    Images: [
+    "Images": [
       {
         "id":1,
-        "url": imageurl
+        "URL": "imageurl"
       }
     ]
   },
