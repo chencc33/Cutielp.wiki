@@ -1,4 +1,4 @@
-# Redux State
+
 ```json
 # Store
 {
