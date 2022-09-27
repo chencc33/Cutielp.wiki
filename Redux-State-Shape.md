@@ -1,6 +1,5 @@
 
 ```json
-# Store
 {
   "session": {
     "user": {
