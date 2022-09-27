@@ -1,5 +1,5 @@
 Cutielp is a Yelp clone.
-## Project Wik:
+## Project Wiki:
 - [API Documentation](https://github.com/chencc33/Cutielp/wiki/API-Documentation)
 - [Database Schema](https://github.com/chencc33/Cutielp/wiki/DataBase-Schema)
 - [Feature List](https://github.com/chencc33/Cutielp/wiki/Feature-List)
