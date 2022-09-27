@@ -221,24 +221,6 @@ Updates and returns an existing project
     * Content-Type: application/json
   * Body:
     ```json
-        {
-          "id": 1,
-          "workspaceId":1,
-          "name": "nah-sana - UPDATED",
-          "status": "On Hold",
-          "dueDate": "2022-09-26",
-          "description": "Create the best application ever, nah-sana! UPDATED",
-          "icon": "icon url"
-        }
-    ```
-* Error response: Body validation error
-
-  * Status Code: 400
-
-  * Headers:
-    * Content-Type: application/json
-  * Body:
-    ```json
           {
                 "id": 1,
                 "ownerId": 1,
@@ -258,6 +240,33 @@ Updates and returns an existing project
             }
     }
     ```
+* Error response: Body validation error
+
+  * Status Code: 400
+
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    ```json
+          {
+            "statusCode":404,
+            "errors":{
+                "name": "Name is required",
+                "email": "Email is required",
+                "website":"Website is required",
+                "open":"Open time is required",
+                "close":"Close time is required",
+                "phone":"Phone number is required",
+                "address":"Address is required",
+                "city": "City is required",
+                "state": "State is required",
+                "country": "Country is required",
+                "zipcode": "Zipcode is required",
+                "description": "Description is required",
+                "priceRange": "PriceRance is required",
+            }
+            }
+    ```
 * Error response: Couldn't find a business with the specified id
 
 * Status Code: 404
@@ -272,6 +281,7 @@ Updates and returns an existing project
         "statusCode": 404
       }
       ```
+
 
 ### Delete a business
 
