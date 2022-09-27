@@ -200,8 +200,111 @@ Return the details of a business by id
       }
     }
     ```
-## Update a business
-## Delete a business
+### Update a business
+Updates and returns an existing project
+* Require Authentication: true
+* Request
+  * Method: PUT
+  * URL: /api/businesses/:businessId
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    ```json
+    {
+      "name": "Panda House Yah!",
+      "website": "www.pandahouseyah.com"
+    }
+    ```
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    ```json
+        {
+          "id": 1,
+          "workspaceId":1,
+          "name": "nah-sana - UPDATED",
+          "status": "On Hold",
+          "dueDate": "2022-09-26",
+          "description": "Create the best application ever, nah-sana! UPDATED",
+          "icon": "icon url"
+        }
+    ```
+* Error response: Body validation error
+
+  * Status Code: 400
+
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    ```json
+          {
+                "id": 1,
+                "ownerId": 1,
+                "name": "Panda House",
+                "email": "pandahouse@gmail.com",
+                "website":"www.pandahouse.com",
+                "open":"12pm",
+                "close":"9pm",
+                "phone":"5207864673",
+                "address":"892 Broadway Ave",
+                "city": "Mesa",
+                "state": "AZ",
+                "country": "United States",
+                "zipcode": 850719,
+                "description": "This is a great place for panda lovers and food lovers!",
+                "priceRange": 3
+            }
+    }
+    ```
+* Error response: Couldn't find a business with the specified id
+
+* Status Code: 404
+
+    * Headers:
+
+    * Content-Type: application/json
+    * Body:
+      ```json
+      {
+        "message": "Business couldn't be found",
+        "statusCode": 404
+      }
+      ```
+
+### Delete a business
+
+Delete an existing business.
+
+* Request
+  * Method: DELETE
+  * URL: /api/businesses/:businessId
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    ```json
+    {
+      "message": "Successfully deleted",
+      "statusCode": 200
+    }
+    ```
+* Error response: Couldn't find a business with the specified id
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Business couldn't be found",
+      "statusCode": 404
+    }
+    ```
 # Review
 ## Get all reviews of a business
 ## Get all reviews of the current user
