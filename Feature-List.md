@@ -15,6 +15,6 @@
 
 ### 3. Reviews (Full CRUD)
   - Logged in users can create a new review
-  - Logged in users can edit any review
-  - Logged in users can delete any review
+  - Logged in users can edit any review they wrote.
+  - Logged in users can delete any review they wrote.
   - Logged in users can view review related to a business or reviews they wrote
