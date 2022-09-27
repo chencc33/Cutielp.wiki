@@ -28,7 +28,9 @@ Return all business
                 "country": "United States",
                 "zipcode": 850719,
                 "description": "This is a great place for panda lovers and food lovers!",
-                "priceRange": 3
+                "priceRange": 3,
+                "createdAt": "date"
+                "updatedAt": "date"
             },
             "2": {
                 "id": 2,
@@ -45,7 +47,9 @@ Return all business
                 "country": "United States",
                 "zipcode": 815097,
                 "description": "This is a great place for micky lovers and food lovers!",
-                "priceRange": 2
+                "priceRange": 2,
+                "createdAt": "date"
+                "updatedAt": "date"
             }
         }
     ```
