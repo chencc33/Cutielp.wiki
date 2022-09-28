@@ -163,7 +163,7 @@ Return the details of a business by id
 * Require Authentication: true
 * Request
   * Method: POST
-  * URL: api/projects
+  * URL: api/businesses
   * Headers:
     * Content-Type: application/json
   * Body:
