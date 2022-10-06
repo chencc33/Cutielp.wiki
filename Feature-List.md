@@ -18,3 +18,12 @@
   - Logged in users can edit any review they wrote.
   - Logged in users can delete any review they wrote.
   - Logged in users can view review related to a business or reviews they wrote
+
+## Future Feature: 
+  - Search Bar.
+  - Upload pictures.
+  - Google Maps.
+  - Profile (Full CRUD)
+    - Logged in users can edit their profile.
+    - Logged in users can delete their accounts.
+    - Logged in users can view their profile.
